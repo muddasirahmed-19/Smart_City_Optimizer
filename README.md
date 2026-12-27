@@ -1,18 +1,18 @@
 # Smart City Transportation Optimizer
 
-A Multi-Algorithm Approach to Traffic Routing and Resource Allocation
-(DAA Complex Engineering Problem — Mini Project)
+A Multi Algorithm Approach to Traffic Routing and Resource Allocation
+(DAA Complex Engineering Problem)
 
 ## Structure
 ```
 smart_city_optimizer/
-├── main.py                 # Integration demo — run this
-├── REPORT.md                # Complexity analysis, proofs, trade-offs skeleton
+├── main.py                 # Integration demo run this
+├── REPORT.md                # Complexity analysis, proofs, trade offs skeleton
 ├── src/
 │   ├── graph.py             # Task 1: Dijkstra, A*, BFS, DFS
 │   ├── dynamic_routing.py   # Task 2: Bellman-Ford DP + D&C incremental reroute
 │   ├── scheduling.py        # Task 3: Greedy / DP / Branch-and-Bound allocation
-│   ├── tsp.py                # Task 4: Nearest-Neighbor / Held-Karp / Branch-and-Bound
+│   ├── tsp.py                # Task 4: Nearest Neighbor / Held Karp / Branch and Bound
 │   └── benchmark.py          # Task 6: empirical runtime benchmarks + charts
 └── results/                  # Generated charts + full_report.json
 ```
@@ -26,7 +26,7 @@ pip install matplotlib
 ```bash
 python3 main.py
 ```
-This runs all six tasks end-to-end: builds a sample 12-intersection
+This runs all six tasks end to end: builds a sample 12-intersection
 city, compares pathfinding algorithms, simulates a traffic spike and
 reroutes, allocates vehicles to routes three different ways, solves a
 10-city TSP exactly and approximately, then runs the empirical
